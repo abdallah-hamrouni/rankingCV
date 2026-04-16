@@ -1,3 +1,74 @@
+#  CV Analyzer – Classement intelligent de CV
+##  Description du projet
+
+Ce projet consiste à développer une application web permettant d’analyser automatiquement des CV en les comparant à une offre d’emploi.  
+L’objectif est d’aider les recruteurs et responsables RH à **gagner du temps** et à **améliorer la prise de décision** grâce à une analyse assistée par intelligence artificielle.
+
+L’application permet de :
+- analyser une offre d’emploi pour en extraire les critères importants ;
+- importer plusieurs CV ;
+- évaluer automatiquement chaque CV ;
+- classer les candidats selon leur pertinence ;
+- afficher une synthèse claire des résultats.
+##  Objectifs
+
+- Automatiser la pré-analyse des candidatures
+- Identifier rapidement les meilleurs profils
+- Mettre en évidence les forces et faiblesses de chaque candidat
+- Fournir une aide à la décision pour les recruteurs
+##  Fonctionnalités principales
+
+### 1️ Analyse de l’offre d’emploi
+L’utilisateur peut :
+- saisir une offre d’emploi en texte
+- ou importer un fichier (PDF, DOCX, TXT)
+
+Le système extrait automatiquement :
+- le titre du poste
+- les compétences obligatoires
+- les compétences souhaitées
+- les mots-clés importants
+
+
+
+### 2️ Import des CV
+- Import de plusieurs CV simultanément
+- Formats supportés : PDF, DOCX, TXT
+- Affichage des fichiers sélectionnés avant analyse
+###  Scoring automatique des CV
+Chaque CV est analysé par rapport à l’offre selon plusieurs critères :
+- compétences techniques
+- expérience
+- formation
+- pertinence globale
+
+Un score sur 100 est attribué à chaque candidat.
+
+
+
+### 4️ Classement des CV
+Les CV sont triés automatiquement :
+- du plus pertinent au moins pertinent
+- avec un rang (Top 1, Top 2, etc.)
+### 5️ Affichage détaillé des résultats
+Une section dédiée permet d’afficher :
+
+####  Classement global
+- Vue synthétique de tous les CV
+- Score et position de chaque candidat
+
+####  Analyse individuelle
+Pour chaque CV :
+- score global
+- points forts 
+- axes d’amélioration 
+- recommandation finale 
+
+
+
+
+
+
 # CV Ranking AI
 
 Application de scoring de CV avec:
