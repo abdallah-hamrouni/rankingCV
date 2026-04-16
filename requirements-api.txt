@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+llama-cpp-python
+pdfplumber
+python-docx
+huggingface_hub
+pydantic
+python-multipart
